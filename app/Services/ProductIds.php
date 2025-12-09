@@ -6,7 +6,6 @@ use App\DataTransferObjects\ProductId;
 use App\Validators\ProductIds\NoDoubledSequences;
 use App\Validators\ProductIds\NoLeadingZeros;
 use App\Validators\ProductIds\NoRepeatedSequences;
-use App\Validators\ProductIds\ProductIdValidator;
 
 class ProductIds
 {
